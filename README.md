@@ -27,7 +27,7 @@ programs.zellij = {
     plugins = {
       autolock = {
         _props = {
-          location = "${pkgs.zellij-autolock}/bin/zellij-autolock.wasm";
+          location = "file:${pkgs.zellij-autolock}/bin/zellij-autolock.wasm";
         };
       };
     };
