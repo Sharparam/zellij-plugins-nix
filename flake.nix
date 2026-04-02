@@ -46,7 +46,7 @@
           # our specific toolchain there.
           craneLib = (crane.mkLib pkgs).overrideToolchain (
             p:
-            p.rust-bin.stable.latest.default.override {
+            p.rust-bin.stable.latest.minimal.override {
               targets = [ "wasm32-wasip1" ];
             }
           );
